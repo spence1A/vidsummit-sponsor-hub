@@ -1,0 +1,1 @@
+ALTER TABLE `venue_floors` MODIFY COLUMN `imageUrl` mediumtext;

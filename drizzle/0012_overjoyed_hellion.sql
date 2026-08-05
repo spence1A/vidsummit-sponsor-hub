@@ -1,0 +1,1 @@
+ALTER TABLE `contract_line_items` MODIFY COLUMN `itemCategory` enum('ga_tickets','vip_tickets','vip_upgrade','virtual_passes','staff_badge','booth_space','workshop','fireside_chat','panel_session','main_stage','keynote_stage','ad_slot','swag_bag','ticket_discount','app_listing','signage','vip_party','special_activation','payment','custom') NOT NULL DEFAULT 'custom';

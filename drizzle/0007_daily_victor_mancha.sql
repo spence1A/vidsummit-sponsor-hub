@@ -1,0 +1,1 @@
+ALTER TABLE `pass_list_entries` ADD `submittedAt` timestamp;
